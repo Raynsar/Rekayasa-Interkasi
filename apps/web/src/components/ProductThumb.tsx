@@ -1,4 +1,13 @@
-import { BookOpen, Briefcase, Coffee, Mouse } from 'lucide-react'
+import {
+  BookOpen,
+  Briefcase,
+  Coffee,
+  CupSoda,
+  Footprints,
+  Headphones,
+  Mouse,
+  Package,
+} from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
 import type { ProductIcon, ProductTone } from '../types/order'
 
@@ -7,6 +16,10 @@ const icons: Record<ProductIcon, LucideIcon> = {
   mouse: Mouse,
   bag: Briefcase,
   coffee: Coffee,
+  bottle: CupSoda,
+  headphones: Headphones,
+  shoe: Footprints,
+  table: Package,
 }
 
 interface Props {

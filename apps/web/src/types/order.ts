@@ -45,7 +45,15 @@ export interface PriceBreakdown {
 }
 
 export type ProductTone = 'orange' | 'blue' | 'green' | 'violet'
-export type ProductIcon = 'book' | 'mouse' | 'bag' | 'coffee'
+export type ProductIcon =
+  | 'book'
+  | 'mouse'
+  | 'bag'
+  | 'coffee'
+  | 'bottle'
+  | 'headphones'
+  | 'shoe'
+  | 'table'
 
 export interface Product {
   id: string

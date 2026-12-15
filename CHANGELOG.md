@@ -13,6 +13,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 > Setelah deploy manual, URL publik dicatat pada commit kecil terpisah di
 > baris ini. Belum ada perubahan fungsional yang direncanakan di Unreleased.
 
+## [2.1.0] - 2026-12-15
+
+### Added
+- Empat produk baru di `services/seedData.ts` (total 8 produk) untuk
+  kebutuhan pengujian UX dengan kuesioner: Botol Minum Tumbler 750ml,
+  Headphone Wireless Studio, Sepatu Sneakers Kampus, dan Meja Lipat
+  Portable.
+- Ikon produk `bottle`, `headphones`, `shoe`, dan `table` pada
+  `ProductThumb`.
+
 ## [2.0.0] - 2026-11-23
 
 Rilis **Varian B — PRD + UX Skill**. Seluruh 42 Acceptance Criteria
