@@ -13,6 +13,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 > Setelah deploy manual, URL publik dicatat pada commit kecil terpisah di
 > baris ini. Belum ada perubahan fungsional yang direncanakan di Unreleased.
 
+## [2.1.1] - 2026-12-19
+
+### Added
+- `PERBANDINGAN.md`: perbandingan Varian A (PRD Only) dan Varian B
+  (PRD + UX Skill), termasuk hasil pengujian UX.
+- Folder `pengujian-ux/`: kuesioner, bukti penyebaran, data jawaban
+  anonim, grafik, serta analisa hasil kuesioner dan analisa UX.
+
+### Changed
+- README: status PRD menjadi Final dan menambahkan tabel tautan
+  deliverable.
+
 ## [2.1.0] - 2026-12-15
 
 ### Added

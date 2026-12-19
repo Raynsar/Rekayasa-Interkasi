@@ -5,9 +5,18 @@
 
 Fitur: Peningkatan Pengalaman Pelacakan Pesanan Shopee
 Versi: 2.0
-Status: Draft
+Status: Final
 Referensi: Worksheet Pertemuan 05–08 (Interview Record U1–U5, Empathy Map,
 Persona, User Journey Map + MOT, Insight→Need→Requirement, User Stories)
+
+## Tautan Deliverable
+
+| Deliverable | Tautan |
+|---|---|
+| Website | https://rekayasa-interkasi-mocha.vercel.app |
+| Perbandingan PRD Only vs PRD + UX Skill | [PERBANDINGAN.md](PERBANDINGAN.md) |
+| Pengujian UX (kuesioner, bukti, analisa) | [pengujian-ux/](pengujian-ux/) |
+| Repo pembanding (PRD Only) | https://github.com/Raynsar/Rekaysa-Interaksi-B |
 
 ## 1. Product Overview
 
